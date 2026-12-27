@@ -198,11 +198,11 @@ Deployment configuration:
 
 ## 📸 Gameplay Screenshots
 
-### Everglow Village
+### 🏘️ Everglow Village
 
 ![Everglow Village](screenshots/village.png)
 
-### Memory Lantern
+### 🏮 Memory Lantern
 
 ![Memory Lantern](screenshots/lantern.png)
 
