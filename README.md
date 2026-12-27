@@ -200,11 +200,11 @@ Deployment configuration:
 
 ### 🏘️ Everglow Village
 
-![Everglow Village](screenshots/village.png)
+![Everglow Village](https://raw.githubusercontent.com/pavansai2413/everglow/main/screenshots/village.png?v=2)
 
 ### 🏮 Memory Lantern
 
-![Memory Lantern](screenshots/lantern.png)
+![Memory Lantern](https://raw.githubusercontent.com/pavansai2413/everglow/main/screenshots/lantern.png?v=2)
 
 ---
 
